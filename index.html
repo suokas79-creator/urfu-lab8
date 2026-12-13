@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps — БагФикс.ру</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-left">
+                <div class="logo">
+                    <img src="img/logo.png" alt="Apps" class="logo-img animate__animated animate__fadeInDown">
+                </div>
+                <h1 class="hero-title animate__animated animate__fadeInLeft" id="heroTitle">Мы Вам поможем,<br>даже если Вы этого не хотите!</h1>
+                <p class="hero-subtitle">Наша компания сама создаст для Вас дизайн,<br>нарисует картинки и напишет код. Вам останется<br>только оплатить счета! 😊</p>
+                <a href="#form" class="btn-yellow pulse-btn">Готов заказать...</a>
+            </div>
+            <div class="hero-right">
+                <div class="phone-wrapper animate__animated animate__fadeInRight">
+                    <img src="img/header-img.png" alt="Приложение" class="phone-img float-phone">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="features-title">Что Вам необходимо? <img src="img/f6.png" alt="" class="title-icon"></h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon-wrap">
+                        <img src="img/f3.png" alt="Что-то важное" class="feature-icon wiggle-icon">
+                    </div>
+                    <h3 class="feature-heading">Что-то важное!</h3>
+                    <p class="feature-text">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrap">
+                        <img src="img/f4.png" alt="А может быть это?" class="feature-icon wiggle-icon">
+                    </div>
+                    <h3 class="feature-heading">А может быть это?</h3>
+                    <p class="feature-text">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon-wrap">
+                        <img src="img/f5.png" alt="Возможно, и это тоже" class="feature-icon wiggle-icon">
+                    </div>
+                    <h3 class="feature-heading">Возможно, и это тоже!!!</h3>
+                    <p class="feature-text">Lorem, ipsum dolor sit amet consectetur<br>adipisicing elit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section 1: Обратный звонок (HTML5 валидация) -->
+    <section class="form-section" id="form">
+        <div class="container">
+            <h2 class="form-title">Форма заказа обратного звонка</h2>
+            <form class="contact-form" id="callbackForm" novalidate>
+                <input type="text" class="form-input" name="name" placeholder="Ваше имя (не 'admin123')" 
+                       required minlength="2" maxlength="50" pattern="[A-Za-zА-Яа-яЁё\s]+">
+                <input type="email" class="form-input" name="email" placeholder="E-mail (рабочий, не info@mail.ru)" 
+                       required pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}">
+                <input type="tel" class="form-input" name="phone" placeholder="Телефон (мы не спамим, честно!)" 
+                       required pattern="[\+]?[0-9\s\-\(\)]{10,20}">
+                <textarea class="form-textarea" name="message" placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?" 
+                          required minlength="10" maxlength="500"></textarea>
+                <button type="submit" class="btn-yellow btn-full" id="submitBtn">Спасите мой бизнес!</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Form Section 2: Подписка на рассылку (JS валидация) -->
+    <section class="subscribe-section" id="subscribe">
+        <div class="container">
+            <h2 class="form-title">Подписка на рассылку</h2>
+            <p class="subscribe-desc">Получайте полезные советы по IT и новости компании</p>
+            <form class="subscribe-form" id="subscribeForm">
+                <div class="form-group">
+                    <label for="subName">Ваше имя:</label>
+                    <input type="text" id="subName" name="subName" placeholder="Иван Иванов">
+                    <span class="error-message" id="subNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="subEmail">E-mail:</label>
+                    <input type="text" id="subEmail" name="subEmail" placeholder="example@mail.ru">
+                    <span class="error-message" id="subEmailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="subTopic">Тема рассылки:</label>
+                    <select id="subTopic" name="subTopic">
+                        <option value="">-- Выберите тему --</option>
+                        <option value="web">Веб-разработка</option>
+                        <option value="mobile">Мобильные приложения</option>
+                        <option value="design">Дизайн</option>
+                        <option value="marketing">Маркетинг</option>
+                    </select>
+                    <span class="error-message" id="subTopicError"></span>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="subAgree" name="subAgree">
+                        Я согласен получать рассылку
+                    </label>
+                    <span class="error-message" id="subAgreeError"></span>
+                </div>
+                <button type="submit" class="btn-yellow btn-full">Подписаться</button>
+            </form>
+            <div class="form-result" id="formResult"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copy">© Все на этом сайте защищено</p>
+            <p class="footer-brand">БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
